@@ -1,6 +1,6 @@
 package projeZamani;
-/*	PROJECT2
- * Ahmet Doğan 220504026
+/*	
+ * Ahmet Doğan 
  * Purpose: Maze solution with BFS algorithm and queue data structure.
  * find() functions are finding the two hole on the maze by searching the out wall of the maze.
  * readMaze() function is reading the maze from maze.txt file.(It should be adjust according to your file path.)
